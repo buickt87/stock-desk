@@ -1,0 +1,211 @@
+{
+  "_meta": {
+    "created": "2026-11-28",
+    "purpose": "One-month PAPER-TRADING practice run. No real money. Not financial advice.",
+    "start_date": "2026-11-30",
+    "review_date": "2026-12-31",
+    "fallback_date": "2026-12-21",
+    "starting_cash": 10000.0,
+    "budget_per_ticker": 2000.0,
+    "tranche_dollars": 500.0,
+    "fractional_shares": true,
+    "price_data_note": "Friday 2026-11-27 closes verified: Yahoo Finance chart data matches stockanalysis.com 'At close: Nov 27, 2026' for all five tickers. Market closed at 1:00 PM ET that day (half day). 52-week highs are the highest intraday high in the trailing ~252 sessions per Yahoo chart data.",
+    "fill_rules": {
+      "T1": "Buy tranche 1 at the CLOSE of the first trading day on/after start_date (unconditional).",
+      "buys_T2_T4": "A buy level counts as hit if the day's LOW <= level. Fill price = the HIGHER of (level, day's close). Never better than close or the level.",
+      "sells": "A sell level counts as hit if the day's HIGH >= level (targets) or LOW <= level (stops). Fill price = the LOWER of (level, day's close). Never better than close or the level.",
+      "same_day_order": "Stop is checked first (assume the worst), then profit targets, then fallback, then buys. At most one sell event per ticker per day. No buys on a day the position is stopped out or sold.",
+      "after_exit": "Once a ticker is fully sold (stop, target, or fallback) it stays closed for the rest of this month's run (no re-entry).",
+      "dividends_and_costs": "Ignored. No commissions, no taxes, no slippage beyond the fill rules above."
+    },
+    "exit_rules": {
+      "target_1": "When a position is open, sell HALF of current shares at avg_cost * (1 + target_pct).",
+      "after_target_1": "Move the stop for the remaining half up to avg_cost (breakeven). Stop adding new tranches.",
+      "target_2": "Sell the remaining half at avg_cost * (1 + 1.5 * target_pct).",
+      "fallback": "On or after fallback_date (Mon 2026-12-21, 3 weeks after start), if the close is >= avg_cost * (1 + fallback_pct), sell ALL remaining shares at that day's close ('take some profit').",
+      "stop": "Sell ALL remaining shares if the day's low <= avg_cost * (1 - stop_pct). avg_cost = average price of all BUY fills so far (sells do not change it) and is recalculated after every new buy.",
+      "month_end": "On review_date (Thu 2026-12-31) do NOT force-sell. Mark open positions to market at the close and report realized + unrealized P&L separately."
+    }
+  },
+  "tickers": {
+    "MSFT": {
+      "name": "Microsoft",
+      "sector": "Technology / cloud software",
+      "friday_close": 492.85,
+      "week52_high": 559.15,
+      "week52_high_date": "2026-11-04",
+      "pct_off_high": -11.9,
+      "recent_lows": {
+        "2026-11-25 intraday low": 477.39,
+        "2026-11-20 close": 484.52
+      },
+      "ma50": 519.5,
+      "ma200": 445.3,
+      "buy_levels": {
+        "T1": 492.85,
+        "T2": 475.0,
+        "T3": 460.0,
+        "T4": 445.0
+      },
+      "buy_level_notes": "T1 = Friday close (bought Monday close). T2 just under the Nov 25 low of 477.39. T3 mid-way. T4 near the 200-day average (445.3).",
+      "target_pct": 10.0,
+      "fallback_pct": 2.5,
+      "stop_pct": 12.0,
+      "thesis": "Why it dipped: part of the Nov 2026 AI-spending selloff. Investors worry that record AI capex (big tech on track for ~$800B this year) and rising borrowing will not pay off fast enough; rates and the midterm data-center politics added to it. MSFT was punished less than peers because it is the only hyperscaler still producing positive free cash flow, and its results were a clean beat (Azure +48% per Nomura). Fundamentals (stockanalysis.com): TTM revenue $346.45B, net income $142.63B, 41% net margin, debt/equity 0.28, forward P/E 23.75, 58 analysts avg target $637.36 (+29%).",
+      "risk": "AI-capex worry could keep hitting the whole group. MSFT free cash flow is only $59.96B on $135.92B of capex (FCF yield 1.64%) and it is raising debt ($25B bond report). Still ~12% off its high only, so there is room to fall further. Heavily tied to the same AI theme as CAT and (indirectly) JPM.",
+      "sources": [
+        "https://stockanalysis.com/stocks/msft/statistics/",
+        "https://www.nomuranow.com/portal/site/nnextranet/en/IWM/resources/files/cio-corner/Daily-Macro-Lens/2026-11-17/Daily-Macro-Lens-Nov-17-Hyperscalers.pdf",
+        "https://www.hl.co.uk/news/ai-stock-sell-off-what-big-tech-warnings-tell-investors",
+        "https://money.usnews.com/investing/news/articles/2026-10-28/cash-is-king-as-investors-draw-new-battle-lines-in-ai-spending-boom",
+        "https://www.investing.com/news/stock-market-news/ai-stocks-slide-on-fears-over-infrastructure-buildout-costs-5050519"
+      ]
+    },
+    "JPM": {
+      "name": "JPMorgan Chase",
+      "sector": "Financials / banking",
+      "friday_close": 322.96,
+      "week52_high": 366.5,
+      "week52_high_date": "2026-08-13",
+      "pct_off_high": -11.9,
+      "recent_lows": {
+        "2026-11-20 intraday low": 309.18,
+        "2026-11-20 close": 310.53
+      },
+      "ma50": 334.8,
+      "ma200": 325.2,
+      "buy_levels": {
+        "T1": 322.96,
+        "T2": 311.0,
+        "T3": 300.0,
+        "T4": 290.0
+      },
+      "buy_level_notes": "T1 = Friday close. T2 just above the Nov 20 low (309.18). T3 round-number support. T4 about -10%.",
+      "target_pct": 8.0,
+      "fallback_pct": 2.5,
+      "stop_pct": 10.0,
+      "thesis": "Why it dipped: two things. (1) Q3 report on Oct 13 was its first profit miss in nearly 3 years (EPS $5.57 vs ~$5.85-5.93 expected) on weaker dealmaking and bond trading, though revenue was still +8% YoY and net interest income +13%. (2) November AI-debt worries: ~$29B of data-center-related loans and fear that a slowdown in AI building hurts loan growth and fees. Fundamentals: TTM revenue $190.73B, net income $64.53B, ROE 18%, forward P/E 12.9, dividend yield 2.04%, avg analyst target $373.65 (+15.7%).",
+      "risk": "Higher-for-longer rates, weaker dealmaking, and credit losses if the AI-debt boom sours (its AI/data-center loans are a stated worry). Banks can fall hard in a credit scare. Debt/equity is not meaningful for a bank (stockanalysis shows 3.59 and a weak Piotroski score of 2 because bank accounting differs).",
+      "sources": [
+        "https://stockanalysis.com/stocks/jpm/statistics/",
+        "https://www.investing.com/news/economy-news/jpmorgans-profit-rises-on-investment-banking-trading-strength-4946101",
+        "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm",
+        "https://www.investing.com/news/stock-market-news/banks-investors-grow-wary-of-ai-debt-spooked-by-marketselloff-5011246",
+        "https://www.tikr.com/blog/jpmorgan-holds-29-billion-in-data-center-loans-as-lenders-turn-reluctant-on-ai-debt"
+      ]
+    },
+    "CAT": {
+      "name": "Caterpillar",
+      "sector": "Industrials / machinery & power equipment",
+      "friday_close": 561.74,
+      "week52_high": 1073.46,
+      "week52_high_date": "2026-06-30",
+      "pct_off_high": -47.7,
+      "recent_lows": {
+        "2026-11-20 intraday low (52-week low)": 508.11,
+        "2026-11-20 close": 510.45
+      },
+      "ma50": 695.1,
+      "ma200": 800.1,
+      "buy_levels": {
+        "T1": 561.74,
+        "T2": 530.0,
+        "T3": 508.0,
+        "T4": 480.0
+      },
+      "buy_level_notes": "T1 = Friday close. T2 between close and the low. T3 at the 52-week low (508.11). T4 about -14.5%, below the low. Wider than the others because CAT swings more (about 3.7% typical daily move vs 2% for JPM/XOM).",
+      "target_pct": 12.0,
+      "fallback_pct": 3.0,
+      "stop_pct": 15.0,
+      "thesis": "Why it dipped: no company-specific bad news. It was caught up in the AI/data-center selloff because its power-generation gear (turbines/engines) is sold to data centers, and because Democrats won Congress in the Nov 3 midterms, raising fears of tighter data-center rules and Texas permit pauses. It fell about 10% in the days right after the election and has lost about half from its June high. Fundamentals: TTM revenue $77.77B, net income $11.83B, record Q3 backlog of $78B, power-generation sales up sharply, forward P/E 18.6, 33 years of dividend growth, avg analyst target $807 (+44%). Power generation was ~15% of 2025 sales ($10.3B of $67.6B) per Yahoo Finance.",
+      "risk": "Highest-risk pick. Down ~48% in 5 months, so the stock is a 'falling knife' and the AI-power part of the story may have been priced too high before. Debt/equity 2.10 (includes its finance arm), debt/EBITDA 2.63. Policy risk is real (Texas permits). Next earnings in late Jan/Feb 2027 are outside this test window. Beta 1.64.",
+      "sources": [
+        "https://stockanalysis.com/stocks/cat/statistics/",
+        "https://www.trefis.com/stock/cat/articles/627850/why-is-caterpillar-stock-falling/2026-11-23",
+        "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-another-6-vertiv-213106252.html",
+        "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-democrats-win-164541866.html",
+        "https://www.investing.com/news/stock-market-news/why-is-caterpillar-stock-sliding-today-93CH-5051166"
+      ],
+      "budget": 1666.68,
+      "tranche_dollars": 416.67,
+      "budget_note": "Capped 2026-11-28 at Patrick's request (before the run started): 4 x $416.67 = $1,666.68 so the worst-case planned loss at the 15% stop is about $250 (vs $300). CAT is the most volatile pick (ATR ~5.2% of price). The unused ~$333 stays in cash."
+    },
+    "ISRG": {
+      "name": "Intuitive Surgical",
+      "sector": "Health care / medical devices (da Vinci surgical robots)",
+      "friday_close": 430.18,
+      "week52_high": 603.88,
+      "week52_high_date": "2026-01-07",
+      "pct_off_high": -28.8,
+      "recent_lows": {
+        "2026-11-20 intraday low": 397.78,
+        "2026-11-20 close": 399.05
+      },
+      "ma50": 427.3,
+      "ma200": 426.4,
+      "buy_levels": {
+        "T1": 430.18,
+        "T2": 410.0,
+        "T3": 398.0,
+        "T4": 380.0
+      },
+      "buy_level_notes": "T1 = Friday close. T2 about -4.7%. T3 at the Nov 20 low (397.78). T4 about -11.7%.",
+      "target_pct": 12.0,
+      "fallback_pct": 3.0,
+      "stop_pct": 13.0,
+      "thesis": "Why it dipped: company-specific, not just the market. After Q3 (Oct 20) it agreed to a $450M antitrust settlement and said it will cut instrument prices (about 3-5% less revenue per procedure, China first in Nov, US in 2027); US da Vinci procedure growth slowed to ~10% and the outlook was narrowed. The market sold on margin/pricing-power worries. Underlying business is strong: Q3 revenue +22%, TTM revenue $11.58B, net income $2.96B, 31% operating margin, NO debt and $4.04B cash, avg analyst target $487.72 (+13%).",
+      "risk": "Pricing power is the real debate and that is not 'temporary market noise'. Valuation is still rich (forward P/E 35.7, trailing 52). Beta 1.44. The stock is down 25% in a year and sits right at its 50 and 200-day averages (~427), so it has not clearly bounced. This is the pick where the dip may be partly deserved.",
+      "sources": [
+        "https://stockanalysis.com/stocks/isrg/statistics/",
+        "https://investor.intuitivesurgical.com/news-releases/news-release-details/intuitive-announces-third-quarter-earnings-6/",
+        "https://insights.citeline.com/medtech-insight/business/earnings/intuitive-quantifies-instrument-pricing-cuts-agrees-to-450m-settlement-as-q3-revenue-rises-22-NDSC4Z36W5HEXEU37TRIKMCIBU/",
+        "https://www.trefis.com/stock/isrg/articles/624632/what-has-the-market-missed-in-intuitive-surgical-stocks-drop/2026-11-12",
+        "https://finance.yahoo.com/healthcare/articles/isrg-agrees-450m-settlement-does-105400768.html"
+      ]
+    },
+    "XOM": {
+      "name": "Exxon Mobil",
+      "sector": "Energy / oil & gas",
+      "friday_close": 160.18,
+      "week52_high": 188.5,
+      "week52_high_date": "2026-10-30",
+      "pct_off_high": -15.0,
+      "recent_lows": {
+        "2026-11-23 intraday low": 156.67,
+        "2026-11-23 close": 156.9,
+        "90-day intraday low": 149.09
+      },
+      "ma50": 168.8,
+      "ma200": 157.0,
+      "buy_levels": {
+        "T1": 160.18,
+        "T2": 156.0,
+        "T3": 150.0,
+        "T4": 143.0
+      },
+      "buy_level_notes": "T1 = Friday close. T2 just under the Nov 23 low (156.67). T3 near the 90-day low (149.09). T4 about -10.7%.",
+      "target_pct": 8.0,
+      "fallback_pct": 2.5,
+      "stop_pct": 10.0,
+      "thesis": "Why it dipped: oil, not AI. Brent peaked at $116.31 on Oct 28 and fell below $90 on Nov 10 on hopes of an end to the Iran war, plus rising US inventories and supply-glut forecasts (Goldman sees Brent about $10 lower next year). Q3 profit was boosted by an unusually high refining margin that the market treats as temporary. Included on purpose as the non-tech, non-AI diversifier. Fundamentals: TTM revenue $388.23B, net income $40.62B, debt/equity 0.13, free cash flow $42.96B, forward P/E 11.4, dividend yield 2.67%, 45 years of dividend growth (stockanalysis.com), beta 0.14.",
+      "risk": "This is the weakest 'temporary dip' case. TIKR's analyst calls it roughly fairly valued and says analysts expect Exxon's earnings to FALL each year through 2029 as oil and refining margins normalize. If oil keeps sliding on a peace deal or supply glut, XOM can keep falling. Revenue is not 'growing' in the same sense as the others (it is commodity-driven). Next earnings ~end of Jan 2027.",
+      "sources": [
+        "https://stockanalysis.com/stocks/xom/statistics/",
+        "https://www.tikr.com/blog/exxonmobil-sinks-11-in-a-month-as-oil-slides-darren-woods-says-its-earnings-power-comes-from-lasting-improvements",
+        "https://finance.yahoo.com/energy/articles/bad-news-exxon-chevron-goldman-154156323.html",
+        "https://kalkinemedia.com/us/stocks/oil-gas/how-is-falling-crude-reshaping-exxonmobil-nysexom-after-its-windfall-year"
+      ]
+    }
+  },
+  "market_context_2026-11-27": {
+    "sp500_close": 7297.49,
+    "nasdaq_close": 24129.5,
+    "dow_close": 50774.94,
+    "note": "Half-day session, closed 1 PM ET. S&P 500 +1.6% Friday and +5.6% for the week (best since April 2025) after a violent November AI-led selloff; 'market-wide gains have done little to erase November's losses' (Reuters). Prices have already bounced off the Nov 20 lows, so these picks are NOT at the bottom of the selloff.",
+    "sources": [
+      "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
+      "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+      "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+    ]
+  }
+}
