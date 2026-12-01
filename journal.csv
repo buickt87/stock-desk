@@ -14,3 +14,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-01,10:25,OPEN,CAT,REVIEWED,"reviewed, no trade; price 583.48, next level T2 530.00 is 9.2% away",yes,,"2026-12-01 10:20 ET, Yahoo"
 2026-12-01,10:25,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 421.94, next level T2 410.00 is 2.8% away",yes,,"2026-12-01 10:20 ET, Yahoo"
 2026-12-01,10:25,OPEN,XOM,REVIEWED,"reviewed, no trade; price 163.075, next level T2 156.00 is 4.3% away",yes,,"2026-12-01 10:20 ET, Yahoo"
+2026-12-01,16:50,CLOSE,MSFT,BUY,"T2: low 471.96 <= level 475.00, filled at max(level, close) = 475.46 (1.0516 sh)",yes,Dipped below T2 then closed back above it; next level T3 460.00,"2026-12-01 close, Yahoo"
+2026-12-01,16:50,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 324.11, nearest level T2 311.00",yes,,"2026-12-01 close, Yahoo"
+2026-12-01,16:50,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 590.01, nearest level T2 530.00",yes,,"2026-12-01 close, Yahoo"
+2026-12-01,16:50,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 416.49, nearest level T2 410.00 (1.6% away)",yes,,"2026-12-01 close, Yahoo"
+2026-12-01,16:50,CLOSE,XOM,NOTRADE,"reviewed, no trade; close 162.11, nearest level T2 156.00",yes,,"2026-12-01 close, Yahoo"
