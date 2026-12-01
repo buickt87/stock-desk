@@ -9,3 +9,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-11-30,16:45,CLOSE,CAT,BUY,"T1: unconditional start buy at 11/30 close 572.28, 0.7281 shares ($500; O570.89 H582.20 L570.00)",yes,"First tranche filled; next level T2 530.00","2026-11-30 close, Yahoo"
 2026-11-30,16:45,CLOSE,ISRG,BUY,"T1: unconditional start buy at 11/30 close 428.83, 1.1660 shares ($500; O430.44 H432.71 L425.55)",yes,"First tranche filled; next level T2 410.00","2026-11-30 close, Yahoo"
 2026-11-30,16:45,CLOSE,XOM,BUY,"T1: unconditional start buy at 11/30 close 161.50, 3.0960 shares ($500; O162.14 H163.54 L161.44)",yes,"First tranche filled; next level T2 156.00","2026-11-30 close, Yahoo"
+2026-12-01,10:25,OPEN,MSFT,REVIEWED,"reviewed, no trade; price 478.77, next level T2 475.00 is 0.8% away",yes,,"2026-12-01 10:20 ET, Yahoo"
+2026-12-01,10:25,OPEN,JPM,REVIEWED,"reviewed, no trade; price 323.87, next level T2 311.00 is 3.97% away",yes,,"2026-12-01 10:20 ET, Yahoo"
+2026-12-01,10:25,OPEN,CAT,REVIEWED,"reviewed, no trade; price 583.48, next level T2 530.00 is 9.2% away",yes,,"2026-12-01 10:20 ET, Yahoo"
+2026-12-01,10:25,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 421.94, next level T2 410.00 is 2.8% away",yes,,"2026-12-01 10:20 ET, Yahoo"
+2026-12-01,10:25,OPEN,XOM,REVIEWED,"reviewed, no trade; price 163.075, next level T2 156.00 is 4.3% away",yes,,"2026-12-01 10:20 ET, Yahoo"
