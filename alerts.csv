@@ -1,2 +1,3 @@
 date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-01,10:46,MSFT,level_T2,477.9,0.61,"T2 level 475.00; price 477.90, day low 477.01, high 484.8; within 1%"
+2026-12-02,12:48,ISRG,level_T2,413.775,0.92,"T2 level 410.00; price 413.77, day low 413.62, high 420.19; within 1%"
