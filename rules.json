@@ -16,7 +16,8 @@
       "sells": "A sell level counts as hit if the day's HIGH >= level (targets) or LOW <= level (stops). Fill price = the LOWER of (level, day's close). Never better than close or the level.",
       "same_day_order": "Stop is checked first (assume the worst), then profit targets, then fallback, then buys. At most one sell event per ticker per day. No buys on a day the position is stopped out or sold.",
       "after_exit": "Once a ticker is fully sold (stop, target, or fallback) it stays closed for the rest of this month's run (no re-entry).",
-      "dividends_and_costs": "Ignored. No commissions, no taxes, no slippage beyond the fill rules above."
+      "dividends_and_costs": "Ignored. No commissions, no taxes, no slippage beyond the fill rules above.",
+      "stand_down": "From 2026-12-02, a T2/T3/T4 buy that would otherwise fill is skipped if that day SPY closes down 1.5% or more vs prior close, OR the stock's sector ETF (MSFT XLK, JPM XLF, CAT XLI, ISRG XLV, XOM XLE) closes down 2% or more vs prior close, OR the stock itself closes down 4% or more vs prior close (falling-knife guard). The skipped tranche stays unfilled and can fill on a later day when its level is hit and no stand-down condition applies. Sells (stops/targets/fallback) and T1 are never blocked. If SPY or sector ETF data is missing, print a warning and do not treat the missing input as a trigger."
     },
     "exit_rules": {
       "target_1": "When a position is open, sell HALF of current shares at avg_cost * (1 + target_pct).",
@@ -27,6 +28,34 @@
       "month_end": "On review_date (Thu 2026-12-31) do NOT force-sell. Mark open positions to market at the close and report realized + unrealized P&L separately."
     }
   },
+  "stand_down": {
+    "effective_date": "2026-12-02",
+    "spy": "SPY",
+    "spy_down_pct": 1.5,
+    "sector_down_pct": 2.0,
+    "stock_down_pct": 4.0,
+    "sector_etf": {
+      "MSFT": "XLK",
+      "JPM": "XLF",
+      "CAT": "XLI",
+      "ISRG": "XLV",
+      "XOM": "XLE"
+    },
+    "applies_to": "T2/T3/T4 ladder buys only; T1 and all sells (stops, targets, fallback) are never blocked",
+    "missing_data": "If SPY or sector ETF close/prior close is missing, print a warning, do not treat the missing input as a trigger, and flag the gap. Never invent prices."
+  },
+  "change_log": [
+    {
+      "date": "2026-11-28",
+      "change": "CAT capped at $1,666.68 (4 tranches of $416.67) so its worst-case planned loss is ~$250. Other tickers unchanged ($500 tranches).",
+      "reason": "Patrick approved the CAT cap before the run started."
+    },
+    {
+      "date": "2026-12-02",
+      "change": "Stand-down rule: skip T2/T3/T4 buys when SPY closes down 1.5% or more, the sector ETF closes down 2% or more, or the stock closes down 4% or more vs prior close. Skipped tranches can fill later. Sells and T1 are never blocked. Effective 2026-12-02.",
+      "reason": "Patrick wants more stand-down days; avoid buying into broad/sector selloffs"
+    }
+  ],
   "tickers": {
     "MSFT": {
       "name": "Microsoft",
