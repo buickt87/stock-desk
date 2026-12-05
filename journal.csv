@@ -44,3 +44,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-04,10:25,OPEN,CAT,REVIEWED,"reviewed, no trade; price 584.72, next level T2 530.00 is 9.4% away",yes,,2026-12-04 10:22 ET
 2026-12-04,10:25,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 429.62, next level T3 398.00 is 7.4% away",yes,,2026-12-04 10:22 ET
 2026-12-04,10:25,OPEN,XOM,REVIEWED,"reviewed, no trade; price 161.35, next level T2 156.00 is 3.3% away",yes,,2026-12-04 10:22 ET
+2026-12-04,16:50,CLOSE,MSFT,NOTRADE,"stand down: MSFT T3 skipped — SPY -1.5%; XLK -3.8%",yes,"Stand-down held off a buy at the close of 450.00; T3 460 stays open and can fill later","2026-12-04 close, Yahoo"
+2026-12-04,16:50,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 317.85, nearest level T2 311.00",yes,,"2026-12-04 close, Yahoo"
+2026-12-04,16:50,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 586.44, nearest level T2 530.00",yes,,"2026-12-04 close, Yahoo"
+2026-12-04,16:50,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 421.63, nearest level T3 398.00",yes,,"2026-12-04 close, Yahoo"
+2026-12-04,16:50,CLOSE,XOM,NOTRADE,"reviewed, no trade; close 162.30, nearest level T2 156.00",yes,,"2026-12-04 close, Yahoo"

@@ -3,3 +3,4 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-02,12:48,ISRG,level_T2,413.775,0.92,"T2 level 410.00; price 413.77, day low 413.62, high 420.19; within 1%"
 2026-12-03,09:38,ISRG,level_T2,412.59,0.63,"T2 level 410.00; price 412.59, day low 408.71, high 412.795; crossed"
 2026-12-04,09:38,MSFT,level_T3,454.1,-1.28,"T3 level 460.00; price 454.10, day low 453.31, high 459.16; crossed"
+2026-12-04,13:48,MSFT,intraday_drop,448.185,-4.05,-4.05% vs prior close
