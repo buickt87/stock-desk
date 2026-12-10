@@ -84,3 +84,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-10,10:25,OPEN,CAT,REVIEWED,"reviewed, no trade; price 538.47, next level T2 530.00 is 1.6% away (within 2%)",yes,,"2026-12-10 10:23 ET, Yahoo"
 2026-12-10,10:25,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 401.37, next level T3 398.00 is 0.9% away (within 2%)",yes,,"2026-12-10 10:23 ET, Yahoo"
 2026-12-10,10:25,OPEN,XOM,REVIEWED,"reviewed, no trade; price 161.44, next level T2 156.00 is 3.4% away",yes,,"2026-12-10 10:23 ET, Yahoo"
+2026-12-10,16:55,CLOSE,MSFT,NOTRADE,stand down: MSFT T4 skipped — SPY -2.9%; XLK -4.1%,yes,,"2026-12-10 close, Yahoo"
+2026-12-10,16:55,CLOSE,CAT,NOTRADE,stand down: CAT T2 skipped — SPY -2.9%; XLI -3.6%; CAT -7.8%,yes,Level 530 was hit (close 530.20) but a -7.8% day trips the falling-knife guard,"2026-12-10 close, Yahoo"
+2026-12-10,16:55,CLOSE,ISRG,NOTRADE,stand down: ISRG T3 skipped — SPY -2.9%; XLV -2.3%; ISRG -4.1%,yes,,"2026-12-10 close, Yahoo"
+2026-12-10,16:55,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 303.18, nearest level T3 300.00 (0.9% away)",yes,,"2026-12-10 close, Yahoo"
+2026-12-10,16:55,CLOSE,XOM,NOTRADE,"reviewed, no trade; close 161.01, nearest level T2 156.00 (3.1% away)",yes,,"2026-12-10 close, Yahoo"

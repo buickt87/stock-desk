@@ -11,3 +11,6 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-09,12:10,MSFT,intraday_drop,457.52,-4.06,-4.06% vs prior close
 2026-12-10,10:11,CAT,intraday_drop,536.635,-6.65,-6.65% vs prior close
 2026-12-10,10:11,CAT,fast_move,536.635,-2.91,-2.91% in 31 min
+2026-12-10,10:43,ISRG,level_T3,399.55,0.39,"T3 level 398.00; price 399.55, day low 398.68, high 409.62; within 1%"
+2026-12-10,11:48,MSFT,level_T4,449.415,0.99,"T4 level 445.00; price 449.42, day low 449.0, high 463.36; within 1%"
+2026-12-10,13:42,CAT,level_T2,532.65,0.5,"T2 level 530.00; price 532.65, day low 531.15, high 555.89; within 1%"
