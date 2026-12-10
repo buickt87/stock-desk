@@ -9,3 +9,5 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-08,10:10,JPM,level_T2,312.44,0.46,"T2 level 311.00; price 312.44, day low 312.01, high 315.6; within 1%"
 2026-12-09,10:11,MSFT,level_T3,463.74,0.81,"T3 level 460.00; price 463.74, day low 463.25, high 470.88; within 1%"
 2026-12-09,12:10,MSFT,intraday_drop,457.52,-4.06,-4.06% vs prior close
+2026-12-10,10:11,CAT,intraday_drop,536.635,-6.65,-6.65% vs prior close
+2026-12-10,10:11,CAT,fast_move,536.635,-2.91,-2.91% in 31 min
