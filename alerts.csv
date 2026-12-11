@@ -14,3 +14,10 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-10,10:43,ISRG,level_T3,399.55,0.39,"T3 level 398.00; price 399.55, day low 398.68, high 409.62; within 1%"
 2026-12-10,11:48,MSFT,level_T4,449.415,0.99,"T4 level 445.00; price 449.42, day low 449.0, high 463.36; within 1%"
 2026-12-10,13:42,CAT,level_T2,532.65,0.5,"T2 level 530.00; price 532.65, day low 531.15, high 555.89; within 1%"
+2026-12-11,09:38,MSFT,3day_drop,438.74,-8.0,-8.00% vs 3 sessions ago
+2026-12-11,09:38,MSFT,level_T4,438.74,-1.41,"T4 level 445.00; price 438.74, day low 435.701, high 440.69; crossed"
+2026-12-11,09:38,JPM,level_T3,302.985,1.0,"T3 level 300.00; price 302.99, day low 301.0, high 304.06; within 1%"
+2026-12-11,09:38,CAT,level_T2,530.78,0.15,"T2 level 530.00; price 530.78, day low 529.51, high 536.936; crossed"
+2026-12-11,09:38,ISRG,level_T3,397.96,-0.01,"T3 level 398.00; price 397.96, day low 396.99, high 400.55; crossed"
+2026-12-11,09:38,XOM,intraday_drop,153.13,-4.89,-4.89% vs prior close
+2026-12-11,09:38,XOM,level_T2,153.13,-1.84,"T2 level 156.00; price 153.13, day low 152.85, high 154.75; crossed"

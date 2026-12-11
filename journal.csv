@@ -94,3 +94,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-11,10:30,OPEN,CAT,REVIEWED,"reviewed, no trade; price 533.30, nearest level next buy T2 530.00 is 0.6% away",yes,,2026-12-11 10:27 ET
 2026-12-11,10:30,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 400.32, nearest level next buy T3 398.00 is 0.6% away",yes,,2026-12-11 10:27 ET
 2026-12-11,10:30,OPEN,XOM,REVIEWED,"reviewed, no trade; price 152.79, nearest level next buy T2 156.00 is 2.1% away",yes,,2026-12-11 10:27 ET
+2026-12-11,16:45,CLOSE,MSFT,BUY,"T4: low 435.70 <= level 445.00, filled at max(level, close) = 445.00",yes,"Filled above the close by rule; never better than level or close",2026-12-11 close Yahoo
+2026-12-11,16:45,CLOSE,CAT,BUY,"T2: low 528.00 <= level 530.00, filled at max(level, close) = 530.00",yes,,2026-12-11 close Yahoo
+2026-12-11,16:45,CLOSE,ISRG,BUY,"T3: low 396.99 <= level 398.00, filled at max(level, close) = 402.67",yes,,2026-12-11 close Yahoo
+2026-12-11,16:45,CLOSE,XOM,NOTRADE,stand down: XOM T2 skipped — XLE -4.8%; XOM -5.3%,yes,Energy sold off hard; tranche stays unfilled,2026-12-11 close Yahoo
+2026-12-11,16:45,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 302.90, nearest level T3 300.00",yes,,2026-12-11 close Yahoo
