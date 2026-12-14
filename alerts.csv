@@ -23,3 +23,4 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-11,09:38,XOM,level_T2,153.13,-1.84,"T2 level 156.00; price 153.13, day low 152.85, high 154.75; crossed"
 2026-12-14,09:36,JPM,level_T3,302.675,0.89,"T3 level 300.00; price 302.68, day low 301.5, high 304.752; within 1%"
 2026-12-14,09:36,XOM,level_T2,153.285,-1.74,"T2 level 156.00; price 153.28, day low 152.485, high 153.663; crossed"
+2026-12-14,11:15,XOM,3day_drop,151.77,-7.07,-7.07% vs 3 sessions ago
