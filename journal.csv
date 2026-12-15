@@ -114,3 +114,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-15,10:30,OPEN,CAT,REVIEWED,"reviewed, no trade; price 535.87, next T3 508.00 is 5.2% away",yes,,"2026-12-15 10:27 ET, Yahoo"
 2026-12-15,10:30,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 407.84, next T4 380.00 is 6.8% away",yes,,"2026-12-15 10:27 ET, Yahoo"
 2026-12-15,10:30,OPEN,XOM,REVIEWED,"reviewed, no trade; price 149.53 is just below T3 150.00 (0.3%); fills only if close-review rules allow",yes,,"2026-12-15 10:27 ET, Yahoo"
+2026-12-15,16:46,CLOSE,JPM,BUY,"T4: low 289.29 <= level 290.00, filled at max(level, close) = 290.41",yes,"Final JPM tranche filled; fully loaded",2026-12-15 close Yahoo
+2026-12-15,16:46,CLOSE,XOM,NOTRADE,"stand down: XOM T3 skipped — XLE -2.3%",yes,"Falling-knife guard held a buy; tranche stays open",2026-12-15 close Yahoo
+2026-12-15,16:46,CLOSE,MSFT,NOTRADE,"reviewed, no trade; close 422.28, all tranches filled; stop ~410.4",yes,,2026-12-15 close Yahoo
+2026-12-15,16:46,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 528.50, nearest level T3 508.00",yes,,2026-12-15 close Yahoo
+2026-12-15,16:46,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 401.79, nearest level T4 380.00",yes,,2026-12-15 close Yahoo
