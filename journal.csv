@@ -124,3 +124,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-16,10:30,OPEN,CAT,REVIEWED,"reviewed, no trade; price 547.33, next buy T3 508.00 is 7.2% away",yes,,"2026-12-16 10:25 ET, Yahoo"
 2026-12-16,10:30,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 404.87, next buy T4 380.00 is 6.1% away",yes,,"2026-12-16 10:25 ET, Yahoo"
 2026-12-16,10:30,OPEN,XOM,REVIEWED,"reviewed, no trade; price 146.40 is below T3 150.00 (2.5% above); T4 143.00 is 2.3% below; stop 142.83 is 2.4% below; fill depends on close and stand-down rules",yes,,"2026-12-16 10:25 ET, Yahoo"
+2026-12-16,16:51,CLOSE,XOM,BUY,"T3: low 145.68 <= level 150.00, filled at max(level, close) = 150.00 (close 146.90); no stand-down (SPY +1.1%, XLE +0.4%, XOM +0.2%)",yes,Yesterday this buy was stood down (XLE -2.3%); today the level was still hit and nothing tripped the guard,"2026-12-16 close, Yahoo"
+2026-12-16,16:51,CLOSE,MSFT,NOTRADE,"reviewed, no trade; close 422.29, all 4 tranches filled; stop 410.41 is 2.9% below",yes,,"2026-12-16 close, Yahoo"
+2026-12-16,16:51,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 292.01, all 4 tranches filled; stop 275.03 is 6.2% below",yes,,"2026-12-16 close, Yahoo"
+2026-12-16,16:51,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 544.63, nearest level T3 508.00 (7.2% below)",yes,,"2026-12-16 close, Yahoo"
+2026-12-16,16:51,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 407.17, nearest level T4 380.00 (7.2% below)",yes,,"2026-12-16 close, Yahoo"
