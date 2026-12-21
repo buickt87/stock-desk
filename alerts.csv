@@ -28,3 +28,4 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-15,10:13,JPM,level_T4,290.925,0.32,"T4 level 290.00; price 290.93, day low 290.63, high 293.98; within 1%"
 2026-12-15,10:13,XOM,3day_drop,149.64,-7.06,-7.06% vs 3 sessions ago
 2026-12-16,09:36,XOM,level_T3,147.085,-1.94,"T3 level 150.00; price 147.09, day low 146.74, high 147.565; crossed"
+2026-12-21,09:42,CAT,level_FALLBACK,575.73,1.57,"FALLBACK level 566.84; price 575.73, day low 572.0, high 578.005; crossed"

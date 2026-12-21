@@ -149,3 +149,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-18,16:45,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 571.11, nearest level T3 508.00 (11.1% below); close is above fallback 566.84, which starts Mon 12/21",yes,Fallback is not active until Mon 12/21,"2026-12-18 close, Yahoo"
 2026-12-18,16:45,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 417.49, nearest level T4 380.00 (9.0% below); fallback 429.05 (starts 12/21) is 2.8% above",yes,,"2026-12-18 close, Yahoo"
 2026-12-18,16:45,CLOSE,XOM,NOTRADE,"reviewed, no trade; close 154.31, nearest level T4 143.00 (7.3% below); stop 140.12 is 9.2% below",yes,,"2026-12-18 close, Yahoo"
+2026-12-21,10:26,OPEN,MSFT,REVIEWED,"reviewed, no trade; price 465.16 (+2.9% vs prior close), all 4 tranches filled; nearest level fallback 478.03 is 2.8% above",yes,,"2026-12-21 10:25 ET, Yahoo"
+2026-12-21,10:26,OPEN,JPM,REVIEWED,"reviewed, no trade; price 305.14 (+0.3% vs prior close), all 4 tranches filled; nearest level fallback 313.23 is 2.7% above",yes,,"2026-12-21 10:25 ET, Yahoo"
+2026-12-21,10:26,OPEN,CAT,REVIEWED,"reviewed, no trade; price 578.94 (+1.4% vs prior close), next buy T3 508.00 is 12.3% away; price is 2.1% above fallback 566.84, which is active from today",yes,,"2026-12-21 10:25 ET, Yahoo"
+2026-12-21,10:26,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 425.00 (+1.8% vs prior close), next buy T4 380.00 is 10.6% away; fallback 429.05 is 1.0% above",yes,,"2026-12-21 10:25 ET, Yahoo"
+2026-12-21,10:26,OPEN,XOM,REVIEWED,"reviewed, no trade; price 155.88 (+1.0% vs prior close), next buy T4 143.00 is 8.3% away; nearest level fallback 159.58 is 2.4% above",yes,,"2026-12-21 10:25 ET, Yahoo"
