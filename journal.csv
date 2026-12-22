@@ -159,3 +159,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-21,16:47,CLOSE,MSFT,NOTRADE,"reviewed, no trade; close 458.76, all 4 tranches filled; fallback 478.03 is 4.2% above; stop 410.41 is 10.5% below",yes,,"2026-12-21 close, Yahoo"
 2026-12-21,16:47,CLOSE,JPM,NOTRADE,"reviewed, no trade; close 305.93, all 4 tranches filled; fallback 313.23 is 2.4% above; stop 275.03 is 10.1% below",yes,,"2026-12-21 close, Yahoo"
 2026-12-21,16:47,CLOSE,XOM,NOTRADE,"reviewed, no trade; close 155.90, nearest buy level T4 143.00 (8.3% below); fallback 159.58 is 2.4% above; stop 140.12 is 10.1% below",yes,,"2026-12-21 close, Yahoo"
+2026-12-22,10:22,OPEN,MSFT,REVIEWED,"reviewed, no trade; price 462.07 (+0.7% vs prior close), all 4 tranches filled; nearest level fallback 478.03 is 3.5% above",yes,,"2026-12-22 10:21 ET, Yahoo"
+2026-12-22,10:22,OPEN,JPM,REVIEWED,"reviewed, no trade; price 306.49 (+0.2% vs prior close), all 4 tranches filled; nearest level fallback 313.23 is 2.2% above",yes,,"2026-12-22 10:21 ET, Yahoo"
+2026-12-22,10:22,OPEN,CAT,REVIEWED,"reviewed, no trade; price 572.35 (-1.6% vs prior close); position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-22 10:21 ET, Yahoo"
+2026-12-22,10:22,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 433.19 (+0.8% vs prior close); position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-22 10:21 ET, Yahoo"
+2026-12-22,10:22,OPEN,XOM,REVIEWED,"reviewed, no trade; price 159.06 (+2.0% vs prior close), next buy T4 143.00 is 10.1% away; nearest level fallback 159.58 is 0.3% above",yes,,"2026-12-22 10:21 ET, Yahoo"
