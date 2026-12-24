@@ -32,3 +32,5 @@ date,time_et,ticker,trigger,price,move_pct,detail
 2026-12-21,10:48,ISRG,level_FALLBACK,426.51,-0.59,"FALLBACK level 429.05; price 426.51, day low 413.94, high 428.74; within 1%"
 2026-12-22,09:38,XOM,level_FALLBACK,158.28,-0.82,"FALLBACK level 159.58; price 158.28, day low 157.785, high 158.64; within 1%"
 2026-12-23,09:34,XOM,level_FALLBACK,158.105,-0.93,"FALLBACK level 159.58; price 158.10, day low 157.295, high 158.18; within 1%"
+2026-12-24,09:38,JPM,level_FALLBACK,310.44,-0.89,"FALLBACK level 313.23; price 310.44, day low 309.918, high 310.67; within 1%"
+2026-12-24,09:38,XOM,level_FALLBACK,159.74,0.1,"FALLBACK level 159.58; price 159.74, day low 159.3, high 160.05; crossed"
