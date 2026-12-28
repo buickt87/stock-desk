@@ -189,3 +189,8 @@ date,time_et,session,ticker,action,reason,rule_followed,lesson,prices_as_of
 2026-12-24,16:48,CLOSE,CAT,NOTRADE,"reviewed, no trade; close 588.78; position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-24 close, Yahoo"
 2026-12-24,16:48,CLOSE,ISRG,NOTRADE,"reviewed, no trade; close 438.28; position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-24 close, Yahoo"
 2026-12-24,16:48,CLOSE,XOM,SELL,"FALLBACK some profit: close 160.16 >= needed 159.58 (avg 155.69 x 1.025), sold all 9.6344 shares at the close 160.16",yes,"XOM closed above its fallback for the first time this week after two near misses","2026-12-24 close, Yahoo"
+2026-12-28,10:35,OPEN,MSFT,REVIEWED,"reviewed, no trade; price 464.79 (-0.4% vs prior close 466.63), all 4 tranches filled; fallback 478.03 is 2.8% above; stop 410.41 is 11.7% below",yes,,"2026-12-28 10:32 ET, Yahoo"
+2026-12-28,10:35,OPEN,JPM,REVIEWED,"reviewed, no trade; price 311.34 (-0.1% vs prior close 311.50), all 4 tranches filled; fallback 313.23 is 0.6% above (within 2%); stop 275.03 is 11.7% below",yes,,"2026-12-28 10:32 ET, Yahoo"
+2026-12-28,10:35,OPEN,CAT,REVIEWED,"reviewed, no trade; price 584.85 (-0.7% vs prior close 588.78); position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-28 10:32 ET, Yahoo"
+2026-12-28,10:35,OPEN,ISRG,REVIEWED,"reviewed, no trade; price 437.44 (-0.2% vs prior close 438.28); position closed by fallback on 2026-12-21, stays closed, no re-entry",yes,,"2026-12-28 10:32 ET, Yahoo"
+2026-12-28,10:35,OPEN,XOM,REVIEWED,"reviewed, no trade; price 160.43 (+0.2% vs prior close 160.16); position closed by fallback on 2026-12-24, stays closed, no re-entry",yes,,"2026-12-28 10:32 ET, Yahoo"

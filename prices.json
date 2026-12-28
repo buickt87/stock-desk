@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-24 13:02 ET",
+ "as_of": "2026-12-28 10:32 ET",
  "source": "Yahoo Finance regularMarketPrice (may be delayed)",
  "prices": {
-  "MSFT": 466.63,
-  "JPM": 311.5,
-  "CAT": 588.78,
-  "ISRG": 438.28,
-  "XOM": 160.16
+  "MSFT": 464.79,
+  "JPM": 311.335,
+  "CAT": 584.85,
+  "ISRG": 437.44,
+  "XOM": 160.43
  }
 }
