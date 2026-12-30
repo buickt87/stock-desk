@@ -29,3 +29,4 @@ date,ticker,action,shares,price,reason,cash,notes
 2026-12-24,XOM,SELL,9.6344,160.16,FALLBACK some profit,6138.19,"avg 155.69, needed >= 159.58, C160.16"
 2026-12-28,ALL,NOFILL,0,0.00,No rule triggered,6138.19,No rule triggered
 2026-12-29,ALL,NOFILL,0,0.00,No rule triggered,6138.19,No rule triggered
+2026-12-30,ALL,NOFILL,0,0.00,No rule triggered,6138.19,No rule triggered
