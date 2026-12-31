@@ -1,0 +1,67 @@
+{
+  "processed_dates": [
+    "2026-12-31"
+  ],
+  "last_processed": "2026-12-31",
+  "pending": {
+    "type": "weekly",
+    "decided": "2026-12-31",
+    "regime": "neutral",
+    "mix": {
+      "A": 0.4,
+      "B": 0.4,
+      "C": 0.2
+    },
+    "targets": {
+      "A": {
+        "SHY": 1.0
+      },
+      "B": {
+        "SHY": 1.0
+      },
+      "C": {
+        "SHY": 1.0
+      }
+    }
+  },
+  "c_hold": "SHY",
+  "regime": null,
+  "mix": null,
+  "unallocated_cash": 10000.0,
+  "sleeves": {
+    "A": {
+      "cash": 0.0,
+      "shares": {}
+    },
+    "B": {
+      "cash": 0.0,
+      "shares": {}
+    },
+    "C": {
+      "cash": 0.0,
+      "shares": {}
+    }
+  },
+  "last_signals": {
+    "regime": "neutral",
+    "spy_adj": 723.4099731445312,
+    "sma200": 734.2945855712891,
+    "sma5": 733.6199951171875,
+    "rsi2": 6.04594324158009,
+    "vix": 17.690000534057617,
+    "credit_gap": -0.015501988380786869,
+    "trend": {
+      "SPY": false,
+      "EFA": false,
+      "IEF": false,
+      "TLT": false,
+      "GLD": false
+    },
+    "A": {
+      "SHY": 1.0
+    },
+    "B": {
+      "SHY": 1.0
+    }
+  }
+}

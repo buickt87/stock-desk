@@ -1,0 +1,2 @@
+date,sleeve,ticker,action,shares,price,cost,cash,reason,day_low,day_high,decided
+2026-12-31,ALL,CASH,START,0,0.00,0.00,10000.00,Paper account opened: $10000 cash; initial decision at the Dec 31 2026 close; first fills at the Jan 4 2027 open; practice only,,,

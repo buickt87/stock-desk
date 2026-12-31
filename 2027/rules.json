@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "created": "2026-12-28",
+    "purpose": "Fresh PAPER account for the version 2 regime-tilt setup, dip-buying sleeve checked daily. No real money. Practice only, not advice.",
+    "approved_by": "Patrick, Dec 28, 2026: run the version 2 regime-tilt setup as a fresh $10,000 paper account starting the first trading day after Dec 31, 2026, with the dip-buying sleeve checked daily.",
+    "based_on": "Version 2 regime tilt in /workspace/paper-trading/ADAPTIVE_STRATEGY_2026-12-28.md, with sleeve C checked daily instead of weekly."
+  },
+  "starting_cash": 10000.0,
+  "initial_decision_date": "2026-12-31",
+  "start_date": "2027-01-04",
+  "evaluation_end": "2027-06-30",
+  "fractional_shares": true,
+  "cost_per_trade_fraction": 0.0005,
+  "sleeves": {
+    "A": {
+      "name": "Equity trend",
+      "rule": "100% SPY if SPY adjusted close > SPY 200-day average at the weekly decision close; otherwise 100% SHY.",
+      "checked": "weekly"
+    },
+    "B": {
+      "name": "Cross-asset trend",
+      "assets": [
+        "SPY",
+        "EFA",
+        "IEF",
+        "TLT",
+        "GLD"
+      ],
+      "rule": "Five equal 20% slots. A slot holds its asset if that asset's adjusted close > its own 200-day average; otherwise that slot holds SHY.",
+      "checked": "weekly"
+    },
+    "C": {
+      "name": "Short-term dip buying (RSI(2))",
+      "checked": "daily",
+      "rsi_entry_below": 10,
+      "rule": "Checked at every close. If C holds SHY and SPY RSI(2) < 10 and SPY adjusted close > SPY 200-day average, C moves to SPY at the next open. If C holds SPY and SPY adjusted close > SPY 5-day average, or SPY adjusted close <= SPY 200-day average, C moves to SHY at the next open. Otherwise no change.",
+      "during_week": "A midweek C change trades only sleeve C's own slice between SPY and SHY at the next open. Sleeves A and B are not reset."
+    }
+  },
+  "regime": {
+    "checked": "weekly, at the close of the last trading day of each week; applied at once, no multi-day confirmation",
+    "healthy": "SPY adjusted close > SPY 200-day average",
+    "stress": "SPY adjusted close < SPY 200-day average x (1 - stress_band), AND (VIX close >= vix_stress OR credit stress)",
+    "neutral": "everything else",
+    "stress_band": 0.01,
+    "vix_stress": 25,
+    "credit_stress_gap": -0.03,
+    "credit_stress": "HYG 63-trading-day return minus IEF 63-trading-day return < -3%",
+    "not_used": "defensive-sector leadership is not used"
+  },
+  "mix": {
+    "healthy": {
+      "A": 0.6,
+      "B": 0.25,
+      "C": 0.15
+    },
+    "neutral": {
+      "A": 0.4,
+      "B": 0.4,
+      "C": 0.2
+    },
+    "stress": {
+      "A": 0.15,
+      "B": 0.65,
+      "C": 0.2
+    }
+  },
+  "schedule": {
+    "weekly_decision": "Close of the last trading day of each week (usually Friday; Thursday when Friday is a market holiday). Sets regime, mix, and sleeve A and B targets, and uses sleeve C's current daily state.",
+    "daily_check": "Every close, sleeve C is checked.",
+    "initial_entry": "Decide at the Thu Dec 31, 2026 close (a weekly decision day, since Fri Jan 1 is a holiday) and fill at the Mon Jan 4, 2027 open.",
+    "run_time": "Run after the close, after 4:30 PM ET. A run during market hours does not process today's unfinished bar."
+  },
+  "fill_rule": "A decision made at a close is filled at the next trading day's open, at the actual traded (unadjusted) open price, and only if that open is within that day's low-high range. Otherwise the run stops and records nothing.",
+  "signals_note": "Signals (moving averages, RSI(2), 63-day returns) use dividend-adjusted closes. Fills and valuations use actual traded prices.",
+  "dividends": "Dividends are not credited to cash in this paper account.",
+  "no_inverse_etf": true,
+  "weekly_review": "Score each sleeve separately. Propose at most one rule change per week. Apply it only if Patrick agrees, and log it in change_log. A second AI reviewer, Logan, checks each week.",
+  "proposed_changes": [],
+  "change_log": []
+}
